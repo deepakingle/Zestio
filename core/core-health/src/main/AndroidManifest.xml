@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Health Connect read permissions -->
+    <uses-permission android:name="android.permission.health.READ_STEPS" />
+    <uses-permission android:name="android.permission.health.READ_HEART_RATE" />
+    <uses-permission android:name="android.permission.health.READ_SLEEP" />
+    <uses-permission android:name="android.permission.health.READ_WEIGHT" />
+    <uses-permission android:name="android.permission.health.READ_TOTAL_CALORIES_BURNED" />
+    <uses-permission android:name="android.permission.health.READ_ACTIVE_CALORIES_BURNED" />
+    <uses-permission android:name="android.permission.health.READ_DISTANCE" />
+
+    <!-- Health Connect write permissions -->
+    <uses-permission android:name="android.permission.health.WRITE_WEIGHT" />
+
+    <!-- Query Health Connect provider (standalone app on Android ≤13, OS-integrated on Android 14+) -->
+    <queries>
+        <package android:name="com.google.android.apps.healthdata" />
+        <!-- Permission request dialog — Android ≤13 (standalone HC app) -->
+        <intent>
+            <action android:name="androidx.health.ACTION_REQUEST_HEALTH_PERMISSIONS" />
+        </intent>
+        <!-- Permission request dialog — Android 14+ (OS-integrated HC) -->
+        <intent>
+            <action android:name="android.health.connect.action.REQUEST_HEALTH_PERMISSIONS" />
+        </intent>
+        <intent>
+            <action android:name="androidx.health.ACTION_SHOW_PERMISSIONS_RATIONALE" />
+        </intent>
+        <intent>
+            <action android:name="android.health.connect.action.HEALTH_HOME_SETTINGS" />
+        </intent>
+    </queries>
+
+</manifest>

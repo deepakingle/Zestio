@@ -1,0 +1,19 @@
+# Copy this file to local.properties and fill in real values.
+# NEVER commit local.properties — it is git-ignored.
+
+# Android SDK path (set automatically by Android Studio)
+sdk.dir=/path/to/your/Android/Sdk
+
+# ─── Phase 4 API Keys ─────────────────────────────────────────────────────────
+
+# Razorpay — https://dashboard.razorpay.com/app/keys
+# Use rzp_test_xxx for dev, rzp_live_xxx for production.
+RAZORPAY_KEY_ID=rzp_test_replace_me
+
+# WhatsApp Business Cloud API — https://developers.facebook.com/apps/<app-id>/whatsapp-business/wa-dev-console/
+# Phone Number ID is found in the WhatsApp Business Manager dashboard.
+WHATSAPP_PHONE_NUMBER_ID=replace_with_phone_number_id
+
+# System User Token (permanent token from Meta Business Manager → System Users).
+# NEVER use a temporary token here.
+WHATSAPP_ACCESS_TOKEN=replace_with_system_user_token
